@@ -36,7 +36,15 @@ hierna is de titel, om die lezen is het gewoon het eerste gedeelte na id:
 hierna is de descriptie:
 >"description":null,
 
-in dit geval is het er gewoon niet dus is  het null
+in dit geval is het er gewoon niet dus is het null
+
+hierna is er allemaal data over de maker van de lijst:
+
+> "creator":{"profile_image_url":"https://wrts-production.s3.eu-west-2.amazonaws.com/user/1700553113-b0ea76fb-ccc3-4e28-9b1d-d6244eac27f0.png ","public_profile_name":"andrei1010network","public_profile_url":"/andrei1010network","package_name":null,"name":"andrei1010","profile_image":{"image_url":"https://wrts-production.s3.eu-west-2.amazonaws.com/user/1700553113-b0ea76fb-ccc3-4e28-9b1d-d6244eac27f0.png ","profile_color":"#29B966","profile_letter":"A"}}
+
+voor dit importeren is veel van deze data (of alle als je niet geeft over credit) nutteloos.
+
+Je kan van de namen het wel weten.
 
 
 
