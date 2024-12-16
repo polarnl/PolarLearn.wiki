@@ -19,8 +19,6 @@ door [hier](https://api.wrts.nl/api/v3/public/lists/178805126) de drukken.
 
 ## De json data lezen
 
-er zijn verschillende secties van de json:
-
 * [metadata](https://github.com/andr3i1010/PolarLearn/wiki/studygo-lijsten-api#metadata)
 
 ### Metadata
@@ -30,10 +28,10 @@ als eerste is de id weer
 
 waarom is een heel erg goede vraag
 
-hierna is de titel, om die lezen is het gewoon het eerste gedeelte na id:
+hierna is de titel.
 > {"id":178805126,"title":"Grandes Lignes e6.1 | Chapitre 1 | Voca ABEF | 2 vmbo-t/havo",
 
-hierna is de descriptie:
+dan is de descriptie:
 >"description":null,
 
 in dit geval is het er gewoon niet dus is het null
@@ -44,7 +42,9 @@ hierna is er allemaal data over de maker van de lijst:
 
 voor dit importeren is veel van deze data (of alle als je niet geeft over credit) nutteloos.
 
-Je kan van de namen het wel weten, behalve voor package_name. Ik heb geen ideewat dat is dus, jammer ¯/_(ツ)_/¯
+Je kan van de element namen het wel weten, behalve voor `package_name`. Ik heb geen idee wat dat betekend dus, jammer ¯/_(ツ)_/¯
+
+
 
 
 
