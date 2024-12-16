@@ -1,5 +1,5 @@
 # Study-go API: Lijsten
-## de json krijgen
+## De json krijgen
 bij Study-go kan je openbare lijsten bekijken zonder inlog, dus we hoeven geen authenticatie te doen.
 
 Om de json van een lijst te bekijken hoef je aleen een basis get request te maken, de link is:
@@ -42,8 +42,21 @@ hierna is er allemaal data over de maker van de lijst:
 
 voor dit importeren is veel van deze data (of alle als je niet geeft over credit) nutteloos.
 
-Je kan van de element namen het wel weten, behalve voor `package_name`. Ik heb geen idee wat dat betekend dus, jammer 
-¯/_(ツ)_/¯
+Je kan van de element namen het wel weten, behalve voor `package_name`. Ik heb geen idee wat dat betekend dus, jammer.
+
+Hierna komt info over hoe vaak je de lijst hebt geoefend, aangezien we geen auth data hebben toegevoegd aan onze request is het gewoon 0
+
+`"times_practiced":0`
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -55,6 +68,6 @@ Je kan van de element namen het wel weten, behalve voor `package_name`. Ik heb g
 
 
 ***
-### extra stuff:
+### Extra stuff
 
 [backup van de voorbeeld json](https://github.com/user-attachments/files/18147620/178805126.json)
