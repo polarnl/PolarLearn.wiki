@@ -5,7 +5,7 @@
 
 # Welkom bij de PolarLearn wiki!
 
-## Hier bevind zich de handleidingen van PolarLearn en geadvanceerde St🤮dyGo handleindingen.
+Hier bevind zich de handleidingen van PolarLearn en geadvanceerde St🤮dyGo handleindingen.
 
 # Links
 PolarLearn:
