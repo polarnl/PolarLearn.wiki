@@ -1,6 +1,6 @@
 # Study-go API: Lijsten
 ## de json krijgen
-bij Study-go kan je alle lijsten bekijken zonder inlog, dus we hoeven geen authenticatie te doen.
+bij Study-go kan je openbare lijsten bekijken zonder inlog, dus we hoeven geen authenticatie te doen.
 
 Om de json van een lijst te bekijken hoef je aleen een basis get request te maken, de link is:
 
@@ -44,7 +44,9 @@ hierna is er allemaal data over de maker van de lijst:
 
 voor dit importeren is veel van deze data (of alle als je niet geeft over credit) nutteloos.
 
-Je kan van de namen het wel weten.
+Je kan van de namen het wel weten, behalve voor package_name. Ik heb geen ideewat dat is dus, jammer ¯/_(ツ)_/¯
+
+
 
 
 
