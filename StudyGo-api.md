@@ -42,7 +42,8 @@ hierna is er allemaal data over de maker van de lijst:
 
 voor dit importeren is veel van deze data (of alle als je niet geeft over credit) nutteloos.
 
-Je kan van de element namen het wel weten, behalve voor `package_name`. Ik heb geen idee wat dat betekend dus, jammer ¯/_(ツ)_/¯
+Je kan van de element namen het wel weten, behalve voor `package_name`. Ik heb geen idee wat dat betekend dus, jammer 
+¯/_(ツ)_/¯
 
 
 
