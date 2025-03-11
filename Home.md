@@ -14,4 +14,4 @@ PolarLearn:
 
 StudyGo:
 
-[St🤮dyGo Lijsten API](https://github.com/andr3i1010/PolarLearn/wiki/StudyGo-api#study-go-api-lijsten)
+[StudyGo Lijsten API](https://github.com/polarnl/PolarLearn/wiki/StudyGo-lijsten-API)
