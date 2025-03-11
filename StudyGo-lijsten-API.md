@@ -1,6 +1,7 @@
-# Study-go API: Lijsten
-## De json krijgen
-bij Study-go kan je openbare lijsten bekijken zonder inlog, dus we hoeven geen authenticatie te doen.
+# StudyGo API: Lijsten
+
+## De JSON krijgen
+bij StudyGo kan je openbare lijsten bekijken zonder authenticatie, dus we hoeven niet in te logen.
 
 Om de JSON van een lijst te bekijken, hoef je aleen een GET request te maken, de link is:
 
