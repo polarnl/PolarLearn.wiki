@@ -51,7 +51,10 @@ Je kan van de element namen het wel weten. package_name is welke pakket de gebru
 Hierna komt info over hoe vaak je de lijst hebt geoefend, aangezien we geen auth data hebben toegevoegd aan onze request is het gewoon 0
 
 `"times_practiced":0`
+Shared en Deleted worden ook aleen relevant met authenticatie
 
+`performance_section_order`
+ik heb geen idee wat dit voor is
 
 
 ***
