@@ -1,5 +1,5 @@
 # instalatie
-## voor windows/penguin:
+## voor windows:
 vraag op discord
 
 ## voor mac/penguin:
