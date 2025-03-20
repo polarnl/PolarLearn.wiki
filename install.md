@@ -2,8 +2,8 @@
 ## voor windows/penguin:
 vraag op discord
 
-## voor mac:
+## voor mac/penguin:
 ```
-sudo bash install/macos.sh
+sudo bash install/unix.sh
 ```
 in de polarlearn dir
