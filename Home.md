@@ -11,7 +11,3 @@ Hier bevind zich de handleidingen van PolarLearn en geadvanceerde St🤮dyGo han
 PolarLearn:
 
 [Installatie](https://github.com/andr3i1010/PolarLearn/wiki/install)
-
-StudyGo:
-
-[StudyGo Lijsten API](https://github.com/polarnl/PolarLearn/wiki/StudyGo-lijsten-API)
